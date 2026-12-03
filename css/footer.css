@@ -1,0 +1,19 @@
+.page-footer {
+  padding: 100px 141px;
+  background-color: var(--navy-blue-color);
+}
+
+.page-footer .brand {
+  width: 264px;
+}
+
+.page-footer .brand__logo {
+  color: var(--cloud-bg);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.page-footer .brand__description {
+  color: var(--cloud-bg);
+  letter-spacing: inherit;
+}

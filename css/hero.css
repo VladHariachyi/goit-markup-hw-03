@@ -1,0 +1,17 @@
+.hero-section {
+  background-color: var(--navy-blue-color);
+}
+
+.hero-section .container {
+  max-width: 496px;
+  margin: 0 auto;
+}
+
+.hero-section .primary-btn {
+  display: block;
+  margin: 0 auto;
+}
+
+.hero-section .page-title {
+  margin-bottom: 48px;
+}

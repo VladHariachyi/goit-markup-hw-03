@@ -1,0 +1,48 @@
+.portfolio-section .container {
+  margin: 0 auto;
+}
+
+.portfolio-section .projects {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 48px;
+}
+
+.portfolio-section .project {
+  width: 360px;
+}
+
+.portfolio-section .project_info {
+  padding: 32px 16px;
+  border-left: 1px solid var(--cornflower-bg);
+  border-right: 1px solid var(--cornflower-bg);
+  border-bottom: 1px solid var(--cornflower-bg);
+}
+
+.portfolio-section .project .project__name {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--navy-blue-color);
+  margin-bottom: 8px;
+}
+
+.portfolio-section .project__link:hover .project__name,
+.portfolio-section .project__link:focus .project__name {
+  color: var(--navy-blue-color);
+}
+
+.portfolio-section .project .project__direction {
+  color: var(--slate-color);
+}
+
+.portfolio-section .project__link:hover .project__direction,
+.portfolio-section .project__link:focus .project__direction {
+  color: var(--slate-color);
+}
+
+.portfolio-section .project .project__name,
+.portfolio-section .project .project__direction {
+  letter-spacing: inherit;
+}

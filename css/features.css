@@ -1,0 +1,26 @@
+.features-section .container {
+  margin: 0 auto;
+}
+
+.features-section .features-list {
+  display: flex;
+  gap: 24px;
+  padding: 0 15px;
+}
+
+.features-section .feature .feature__title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--navy-blue-color);
+  margin-bottom: 8px;
+}
+
+.features-section .feature .feature__description {
+  color: var(--slate-color);
+}
+
+.features-section .feature .feature__title,
+.features-section .feature .feature__description {
+  letter-spacing: inherit;
+}
