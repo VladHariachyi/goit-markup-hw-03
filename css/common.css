@@ -72,6 +72,7 @@ img {
   font-size: 18px;
   letter-spacing: 0.03em;
   line-height: 1.3333;
+  display: block;
 }
 
 .logo__prefix {
@@ -116,7 +117,9 @@ img {
 }
 
 .container {
+  margin: 0 auto;
   max-width: 1158px;
+  padding: 0 15px;
 }
 
 .sr-only {

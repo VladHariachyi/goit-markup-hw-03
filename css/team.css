@@ -2,10 +2,6 @@
   background-color: var(--cloud-bg);
 }
 
-.team-section .container {
-  margin: 0 auto;
-}
-
 .team-section .team-members {
   display: flex;
   gap: 24px;
@@ -14,7 +10,7 @@
 .team-section .team-member {
   width: 264px;
   background-color: var(--white-color);
-  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
   border-end-end-radius: 4px;
 }
 

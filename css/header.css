@@ -3,9 +3,7 @@
 }
 
 .page-header .container {
-  margin: 0 auto;
-  padding: 24px 15px;
-  justify-content: space-between;
+  gap: 340px;
 }
 
 .page-header__wrapper {
@@ -27,6 +25,7 @@
 .page-header .page-nav__link {
   font-weight: 500;
   letter-spacing: 0.02em;
+  display: block;
 }
 
 .page-header .page-nav__link,
@@ -36,6 +35,13 @@
 
 .page-header .contacts__link {
   font-style: normal;
+  display: block;
+}
+
+.page-header .logo,
+.page-header .page-nav__link,
+.page-header .contacts__link {
+  padding: 24px 0;
 }
 
 .page-header .page-nav__link:hover,
