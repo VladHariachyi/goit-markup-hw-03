@@ -6,7 +6,8 @@
 }
 
 .portfolio-section .project {
-  width: 360px;
+  max-width: 360px;
+  min-width: 288px;
 }
 
 .portfolio-section .project_info {
