@@ -3,6 +3,10 @@
   gap: 24px;
 }
 
+.features-section .feature {
+  width: calc(100% / 4);
+}
+
 .features-section .feature .feature__title {
   font-weight: 500;
   font-size: 20px;
