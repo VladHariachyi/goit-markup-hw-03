@@ -4,7 +4,7 @@
 }
 
 .features-section .feature {
-  width: calc(100% / 4);
+  width: calc((100% - 72px) / 4);
 }
 
 .features-section .feature .feature__title {
